@@ -1,0 +1,95 @@
+.navbar {
+    background-color: #2196F3;
+    overflow: hidden;
+    display:flex;
+    justify-content: center;
+    padding: 10px 0 ;
+}
+
+.navbar a {
+    color:white;
+    padding:14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover{
+    background-color: #3676ff;
+    border-radius: 5px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Layout dasar body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e4e4e4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Konten utama */
+.container {
+  flex: 1; /* agar mendorong footer ke bawah jika konten pendek */
+  max-width: 400px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Input dan tombol */
+input,
+select,
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Tombol utama */
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button.reset {
+    background-color: #f44336;
+    margin-top:5px;
+}
+
+button.reser:hover{
+    background-color: #d32f2f;
+}
+
+#hasil {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+footer {
+    background-color: #2196F3;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    margin-top: auto;
+}

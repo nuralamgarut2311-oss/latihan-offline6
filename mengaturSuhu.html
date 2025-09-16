@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengatur Suhu</title>
+    <link rel="stylesheet" href="mengaturSuhu.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="home.html">Home</a>
+        <a href="kalkulator.html">Kalkulator</a>
+        <a href="mengaturSuhu.html">Konversi Suhu</a>
+        <a href="bmi.html">BMI (Body Mass Index)</a>
+    </div>
+      <div class="container">
+    <h2>Konversi Suhu</h2>
+
+    <input type="number" id="inputSuhu" placeholder="Masukkan suhu">
+    <select id="satuanAwal">
+      <option value="c">Celcius</option>
+      <option value="f">Fahrenheit</option>
+      <option value="k">Kelvin</option>
+      <option value="r">Reamur</option>
+    </select>
+
+    <button onclick="konversiSuhu()">Konversi</button>
+    <button onclick="resetForm()">Reset</button>
+
+    <div id="hasil"></div>
+  </div>
+
+    <script src="mengaturSuhu.js"></script>
+
+    <footer>
+    &copy; 2025 Web Sederhana — Dibuat oleh [Nur Alam]
+  </footer>
+</body>
+</html>

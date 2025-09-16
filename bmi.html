@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+    <link rel="stylesheet" href="bmi.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="home.html">Home</a>
+        <a href="kalkulator.html">Kalkulator</a>
+        <a href="mengaturSuhu.html">Konversi Suhu</a>
+        <a href="bmi.html">BMI (Body Mass Index)</a>
+    </div>
+
+    <div class="container">
+    <h2>Kalkulator BMI</h2>
+
+    <input type="number" id="berat" placeholder="Berat Badan (kg)">
+    <input type="number" id="tinggi" placeholder="Tinggi Badan (cm)">
+
+    <button onclick="hitungBMI()">Hitung BMI</button>
+    <button onclick="resetForm()">Reset</button>
+
+    <div id="hasil"></div>
+  </div>
+
+  <script src="bmi.js"></script>
+
+  <footer>
+    &copy; 2025 Web Sederhana — Dibuat oleh [Nur Alam]
+  </footer>
+
+</body>
+</html>
